@@ -142,9 +142,9 @@ if st.button("🔍 Predict Cancer"):
     st.markdown("---")
 
     if "Benign" in result:
-        st.success(f"✅ Prediction Result: {result}")
+        st.success(f" Prediction Result: {result}")
 
     else:
-        st.error(f"⚠️ Prediction Result: {result}")
+        st.error(f" Prediction Result: {result}")
 
 st.markdown("---")
