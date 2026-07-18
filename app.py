@@ -6,37 +6,25 @@ st.set_page_config(
     page_icon="",
     layout="wide"
 )
-
-# Custom CSS
 st.markdown("""
 <style>
-
-/* Main Background */
 .main {
     background-color: #f8fafc;
 }
-
-/* Page Layout */
 .block-container {
     padding-top: 2rem;
     padding-bottom: 2rem;
     max-width: 1200px;
 }
-
-/* Title */
 h1 {
     color: #1F4E79;
     text-align: center;
     font-weight: 700;
 }
-
-/* Subtitle */
 h4 {
     text-align: center;
     color: #6b7280;
 }
-
-/* Input Boxes */
 [data-testid="stNumberInput"] {
     background-color: #eef5ff;
     border: 1px solid #d0e3ff;
@@ -44,13 +32,9 @@ h4 {
     padding: 6px;
     margin-bottom: 8px;
 }
-
-/* Input Hover */
 [data-testid="stNumberInput"]:hover {
     border: 1px solid #4F8BF9;
 }
-
-/* Predict Button */
 .stButton > button {
     width: 100%;
     background-color: #4F8BF9;
@@ -62,37 +46,25 @@ h4 {
     border: none;
     transition: 0.3s ease;
 }
-
-/* Button Hover */
 .stButton > button:hover {
     background-color: #3A73D9;
     color: white;
 }
-
-/* Success Message */
 .stSuccess {
     border-radius: 12px;
 }
-
-/* Error Message */
 .stError {
     border-radius: 12px;
 }
-
-/* Horizontal Line */
 hr {
     border: 1px solid #dfe6ee;
 }
-
-/* Footer */
 footer {
     visibility: hidden;
 }
 
 </style>
 """, unsafe_allow_html=True)
-
-# Header
 st.title(" Breast Cancer Detection System")
 
     
